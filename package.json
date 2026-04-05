@@ -13,9 +13,15 @@
     "format:check": "prettier --check .",
     "tauri": "tauri",
     "tauri:dev": "tauri dev",
-    "tauri:build": "tauri build"
+    "tauri:build": "tauri build",
+    "agents:research": "bun run agents/research.ts",
+    "agents:person": "bun run agents/person.ts",
+    "agents:scoring": "bun run agents/scoring.ts",
+    "agents:lead-finder": "bun run agents/lead-finder.ts",
+    "agents:run": "bun run agents/runner.ts"
   },
   "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.92",
     "@base-ui/react": "^1.3.0",
     "@tabler/icons-react": "^3.41.1",
     "@tanstack/react-query": "^5.96.1",
